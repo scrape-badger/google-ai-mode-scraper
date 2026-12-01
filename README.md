@@ -356,6 +356,8 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 - [ChatGPT Scraper API](https://github.com/scrape-badger/chatgpt-scraper): Answers and cited sources from chatgpt.com, plus brand-visibility scoring
 - [Perplexity Scraper API](https://github.com/scrape-badger/perplexity-scraper): Answers and cited sources from perplexity.ai, plus brand-visibility scoring
 - [Gemini Scraper API](https://github.com/scrape-badger/gemini-scraper): Answers and cited sources from gemini.google.com, plus brand-visibility scoring
+- [LLM Scraper API](https://github.com/scrape-badger/llm-scraper-api): Answers and sources from every major AI assistant, one example repo each
+- [Google Scraper API](https://github.com/scrape-badger/google-scraper-api): Every Google product we cover, with one example repo per product
 
 ## Learn more
 
