@@ -166,7 +166,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ai-mode.mjs) · [cURL](examples/curl/ai-mode.sh) · [Output sample](output-samples/ai-mode.json) (14 KB)
+[Node.js](examples/nodejs/ai-mode.mjs) · [cURL](examples/curl/ai-mode.sh) · [Output sample](output-samples/ai-mode.json) (12 KB)
 
 ### Get the AI Overview for a search
 
@@ -223,8 +223,8 @@ A real response from `GET /v1/google/ai-mode/search`, trimmed to the first items
       "index": 1
     },
     {
-      "title": "Best Project Management Software for Small Teams in 2026, Video, watch on YouTube",
-      "link": "https://www.youtube.com/watch?v=2CPcky1KQJo&vl=en-US",
+      "title": "YouTube · Apetech Tech Tutorials",
+      "link": "https://www.youtube.com/watch?v=hCsvOzL1b8Y&vl=en-US&t=21",
       "snippet": null,
       "source": null,
       "favicon": null,
